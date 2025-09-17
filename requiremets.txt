@@ -1,0 +1,5 @@
+blessed
+numpy
+matplotlib
+pillow
+PyQt6==6.7.1 

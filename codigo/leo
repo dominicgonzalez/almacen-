@@ -1,0 +1,198 @@
+from Varios import nuevoTema, menu, factorial
+
+print ("I love BlackPink") 
+
+#Esto es un comentario 
+
+""" 
+Esto es un comentario  
+de  
+multiples lineas 
+"""
+def nuevoTema(tema):
+  print(f"******** {tema} **********")
+
+# ================ Variables =============== 
+
+nuevoTema("variables")
+# int (entero) 
+numero = 6 
+print("numero: ", numero)
+resultado= factorial(6) 
+print("resultado")
+# float  (decimal) 
+temperatura=22.7 
+print("temperatura: ",temperatura) 
+# str (nombre) 
+nombre = 'Jisoo Kim' 
+print("nombre: " ,nombre) 
+# bool (verdadero o falso) 
+fuma = True 
+print ("fuma: ",fuma) 
+# ================ Operadores =============== 
+nuevoTema("operadores")
+print("-----------------Aritmeticos") 
+numero1 = 20 
+numero2 = 3 
+print("numero1: ",numero1) 
+print("numero2: ",numero2) 
+print ("numero1 + numero2: ",numero1 + numero2) 
+print ("numero1 - numero2: ",numero1 - numero2) 
+print ("numero1 * numero2: ",numero1 * numero2) 
+print ("numero1 / numero2: ",numero1 / numero2) 
+print ("numero1 % numero2: ",numero1 % numero2) 
+print ("numero1 ** numero2: ",numero1 ** numero2) 
+print("-----------------Lógicos") 
+print (f"{numero1} > {numero2}:  {numero1 > numero2}") 
+print (f"{numero1} < {numero2}:  {numero1 < numero2}") 
+print (f"{numero1} >= {numero2}:  {numero1 >= numero2}") 
+print (f"{numero1} <= {numero2}:  {numero1 <= numero2}") 
+print (f"{numero1} == {numero2}:  {numero1 == numero2}")
+# control s es para guardar
+# True asi se escribe.
+# ================= lista =================
+nuevoTema("lista")
+frutas = ["kiwis", "manzanas", "melones","limones", "piñas","naranjas", "platano"]
+print("frutas:", frutas)
+
+varios = [23,457.23,True,"dominic", frutas]
+print("varios: ", varios)
+
+print("frutas[3]: ", frutas[3]) # inicio
+print("frutas[1:5]: ", frutas[1:5]) # de inicio al final
+print("frutas[1:5:2]: ", frutas[1:5:2])#saltos de donde a donde
+
+print("frutas[:4]: ", frutas[:4])# hasta (no incluye numero)
+print("frutas[:4]: ", frutas[:4]) # saltos desde donde a donde
+
+print("tamaño de las frutas'len(frutas): ", len(frutas)) #
+print("ultimo elemento de la lista de 'frutas[len(frutas)-1]: ", frutas[len(frutas)-1])
+print("ultimo elemento de la lista de 'frutas[len(frutas)-1]: ",frutas[-1] )
+print("ultimo elemento de la lista de 'frutas[len(frutas)-2]: ",frutas [-2] )
+print("ultimo elemento de la lista de 'frutas[len(frutas)-3]: ",frutas [-3] )
+
+print("agregando un elemento a la lista")
+print("frutas.append('mangos'):", frutas.append('mangos')) #agregar un elemnto
+print("frutas.append('arandanos'):", frutas.append('arandanos'))
+print("frutas:", frutas)
+print("elimina un elementoa la lista")
+print("frutas.remove('kiwis'):", frutas.remove('kiwis')) # quitar un elemento
+print("frutas:", frutas)
+
+print("ordenar la lista")
+print("frutas.sort(): ", frutas.sort())# ordenar alfabeticamente
+print("frutas:", frutas)
+print("invertir lista:")
+print("frutas.reverse():", frutas.reverse())# invertir lista
+print("frutas:", frutas)
+# ================= lista de control =================
+nuevoTema("lista de control")
+print("----For")
+for i in range(6): # obtener acada objeto que tenga
+  print(i)
+print("------") 
+for i in range(3,6): # acotar desde el 3 al 6
+  print(i)
+print("------") 
+for i in range(1,20,2): # ponwe del 1 al 120 de dos en dos 
+  print(i)
+print("------") 
+print("------ con listas") 
+for indice, fruta in enumerate(frutas):  # para enumerar en lista. 
+  print(f"{indice}.- {fruta}") # esto es para darle mas presentacion al ejecutar el codigo
+
+print("----- For de una sola linea")  
+[print(fruta) for fruta in frutas]
+
+print("------ con en continue")
+for i in range (8):
+ if i >2 and i <5:
+  continue
+  print(i)
+print("-------con en break")
+for  i in  range (8):
+  if i >2:
+    break
+    print(i)
+
+nuevoTema("While")
+menu()
+
+nuevoTema("instrucciones de control")
+
+nuevoTema("if - else ")
+
+entrego_proyecto = True
+el_proyecto_funciona = True
+calificacion = 30
+if calificacion >= 70:
+  print("el alumno aprobo :)))") 
+else: 
+  if entrego_proyecto and el_proyecto_funciona:
+    print("puede pasar") 
+  else:
+    print(f"el alumno esta reprobado su califacion fue {calificacion} :(")
+  
+if not 0:
+  print("la condicion es falsa con 0")
+if not False:
+  print("la condicion es falsa con false")
+if not None:
+  print("la condicion es falsa con None") 
+if not []:
+  print("la condicion es falsa con lista vacia")  
+
+def nuevoTema(tema):
+  print(f"================== {tema} ============")
+
+nuevoTema("funciones")
+print( )  
+def factorial(numero):
+ numero = 1
+ if numeero < 0:
+   return "no se puede calcular el factorial"
+
+ for i in range (1, numero + 1):
+   resultado = resultado * i 
+ return resultado 
+
+nuevoTema("Diccionario")  
+
+persona = {
+  'nombre':'jose luis',
+  'edad': 22,
+  'fuma': True,
+  'estatura' : 1.80,
+  'hobbies': ['tomar', 'leer', 'pintar']
+}
+print('personas:', persona)
+print('persona.get("nombre"):', persona.get("nombre"))
+#print('personas:', persona)
+#print('persona["deporte"]:', persona["deporte"]) no ocupar esta forma con las corcheas para acceder a un objeto
+
+print('persona.get("deporte"):', persona.get("deporte"))
+print("-----Accediendo a las claves")
+print('persona.keys():', persona.keys())
+
+print("-----Accediendo a valores")
+print('persona.values():', persona.values())
+
+print("-----Accediendo a elementos")
+print('persona.items():', persona.items())
+
+print("-----Accediendo a valor")
+for clave, valor in persona.items():
+  print(f"{clave}: {valor}")
+
+print("----Modificando valores")
+persona.update({'nombre' : 'pancho'})
+print(persona)
+
+print("----obtener un valor y borrar la clave")
+result = persona.pop ('nombre')
+print(resultado)
+print(persona)
+
+print("----borrando el contenido")
+persona.clear()
+print(persona)
